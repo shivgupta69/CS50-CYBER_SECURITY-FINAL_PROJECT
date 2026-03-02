@@ -1,6 +1,6 @@
 Email Phishing Attack Case Study
 
-CS50 Introduction to Cybersecurity – Final Project
+CS50 Introduction to Cybersecurity – Project
 
 Author
 
